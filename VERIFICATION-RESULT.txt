@@ -1,0 +1,29 @@
+Command: python -m unittest discover -s tests -v
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_concurrent_enrollments_never_exceed_capacity (test_service.CourseWaitlistTests.test_concurrent_enrollments_never_exceed_capacity) ... ok
+test_drop_of_waitlisted_learner_does_not_mutate_queue (test_service.CourseWaitlistTests.test_drop_of_waitlisted_learner_does_not_mutate_queue) ... ok
+test_duplicate_enrollment_does_not_create_duplicate (test_service.CourseWaitlistTests.test_duplicate_enrollment_does_not_create_duplicate) ... ok
+test_enroll_with_available_capacity (test_service.CourseWaitlistTests.test_enroll_with_available_capacity) ... ok
+test_fifo_promotion (test_service.CourseWaitlistTests.test_fifo_promotion) ... ok
+test_full_capacity_adds_eligible_learner_to_waitlist (test_service.CourseWaitlistTests.test_full_capacity_adds_eligible_learner_to_waitlist) ... ok
+test_ineligible_front_entry_is_skipped_and_removed (test_service.CourseWaitlistTests.test_ineligible_front_entry_is_skipped_and_removed) ... ok
+test_invalid_and_repeated_drops_do_not_change_state (test_service.CourseWaitlistTests.test_invalid_and_repeated_drops_do_not_change_state) ... ok
+test_invalid_enrollment_inputs (test_service.CourseWaitlistTests.test_invalid_enrollment_inputs) ... ok
+test_prerequisite_failure_never_enrolls_or_waitlists (test_service.CourseWaitlistTests.test_prerequisite_failure_never_enrolls_or_waitlists) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.008s
+
+OK
+
+Exit code: 0
